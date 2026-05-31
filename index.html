@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Refrigerator Repair & Services in Mysore | Smart Cool Solutions</title>
+  <meta name="description" content="Trusted refrigerator repair in Mysore for every brand & model. Same-day doorstep service, genuine parts, transparent pricing. Call +91 86605 19706." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --orange:       #F47920;
+      --orange-light: #FF9A3C;
+      --orange-dark:  #D4650C;
+      --navy:         #0D1B2A;
+      --navy-mid:     #1A2D42;
+      --navy-soft:    #243550;
+      --white:        #FFFFFF;
+      --off-white:    #F8F9FA;
+      --light-gray:   #EEF1F5;
+      --text-dark:    #1C2B3A;
+      --text-mid:     #4A5A6A;
+      --text-light:   #7A8B9A;
+      --border:       #DEE4EC;
+      --shadow:       0 4px 24px rgba(13,27,42,0.10);
+      --shadow-lg:    0 12px 48px rgba(13,27,42,0.15);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--text-dark); background: var(--white); line-height: 1.6; }
+
+    /* ─── TOP BAR ─── */
+    .topbar { background: var(--navy); padding: 8px 0; font-size: 13px; color: rgba(255,255,255,0.75); }
+    .topbar-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .topbar a { color: var(--orange-light); text-decoration: none; }
+    .topbar span { margin: 0 6px; opacity: 0.4; }
+
+    /* ─── HEADER ─── */
+    header { background: var(--white); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 16px rgba(13,27,42,0.07); }
+    .nav-inner { max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 800; color: var(--navy); text-decoration: none; display: flex; align-items: center; gap: 8px; }
+    .logo span { color: var(--orange); }
+    .logo-icon { width: 36px; height: 36px; background: var(--orange); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; }
+    nav { display: flex; gap: 28px; align-items: center; }
+    nav a { font-family: 'Outfit', sans-serif; font-weight: 500; font-size: 15px; color: var(--text-dark); text-decoration: none; transition: color .2s; }
+    nav a:hover { color: var(--orange); }
+    .nav-cta { background: var(--orange); color: white !important; padding: 9px 20px; border-radius: 8px; font-weight: 600 !important; transition: background .2s, transform .15s !important; }
+    .nav-cta:hover { background: var(--orange-dark) !important; transform: translateY(-1px); }
+    .hamburger { display: none; cursor: pointer; background: none; border: none; font-size: 24px; color: var(--navy); }
+
+    /* ─── HERO ─── */
+    .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 60%, #1e3a5f 100%); color: white; padding: 80px 24px 90px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; top: -100px; right: -100px; width: 500px; height: 500px; background: radial-gradient(circle, rgba(244,121,32,0.15) 0%, transparent 70%); pointer-events: none; }
+    .hero::after { content: ''; position: absolute; bottom: -80px; left: -60px; width: 300px; height: 300px; background: radial-gradient(circle, rgba(244,121,32,0.08) 0%, transparent 70%); pointer-events: none; }
+    .hero-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; position: relative; z-index: 1; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(244,121,32,0.18); border: 1px solid rgba(244,121,32,0.35); color: var(--orange-light); font-size: 13px; font-weight: 600; padding: 5px 14px; border-radius: 50px; margin-bottom: 18px; font-family: 'Outfit', sans-serif; letter-spacing: 0.3px; }
+    .hero h1 { font-family: 'Outfit', sans-serif; font-size: clamp(32px, 4.5vw, 52px); font-weight: 800; line-height: 1.12; margin-bottom: 18px; }
+    .hero h1 em { font-style: normal; color: var(--orange-light); }
+    .hero-desc { font-size: 17px; color: rgba(255,255,255,0.78); margin-bottom: 32px; line-height: 1.7; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: var(--orange); color: white; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 16px; padding: 14px 28px; border-radius: 10px; text-decoration: none; border: none; cursor: pointer; transition: background .2s, transform .15s, box-shadow .2s; box-shadow: 0 4px 20px rgba(244,121,32,0.35); }
+    .btn-primary:hover { background: var(--orange-dark); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(244,121,32,0.45); }
+    .btn-outline { display: inline-flex; align-items: center; gap: 8px; border: 2px solid rgba(255,255,255,0.35); color: white; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 16px; padding: 12px 26px; border-radius: 10px; text-decoration: none; transition: border-color .2s, background .2s; }
+    .btn-outline:hover { border-color: var(--orange-light); background: rgba(244,121,32,0.1); }
+    .hero-stats { display: flex; gap: 32px; margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.12); }
+    .hero-stat-num { font-family: 'Outfit', sans-serif; font-size: 28px; font-weight: 800; color: var(--orange-light); }
+    .hero-stat-label { font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 2px; }
+    .hero-visual { display: flex; flex-direction: column; gap: 16px; }
+    .hero-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; padding: 20px 24px; backdrop-filter: blur(8px); transition: background .2s; }
+    .hero-card:hover { background: rgba(255,255,255,0.11); }
+    .hero-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+    .hero-card-icon { width: 40px; height: 40px; background: rgba(244,121,32,0.2); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; }
+    .hero-card-title { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 16px; }
+    .hero-card p { font-size: 14px; color: rgba(255,255,255,0.65); line-height: 1.5; }
+
+    /* ─── SECTIONS ─── */
+    .section { padding: 80px 24px; }
+    .section-alt { background: var(--off-white); }
+    .section-dark { background: var(--navy); color: white; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-label { font-family: 'Outfit', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+    h2.section-title { font-family: 'Outfit', sans-serif; font-size: clamp(26px, 3.5vw, 40px); font-weight: 800; line-height: 1.2; color: var(--text-dark); margin-bottom: 16px; }
+    .section-dark h2.section-title { color: white; }
+    .section-sub { font-size: 17px; color: var(--text-mid); max-width: 640px; }
+    .section-dark .section-sub { color: rgba(255,255,255,0.65); }
+    .section-header { margin-bottom: 52px; }
+    .section-header.center { text-align: center; }
+    .section-header.center .section-sub { margin: 0 auto; }
+
+    /* ─── TRUST BAR ─── */
+    .trust-bar { background: var(--orange); padding: 18px 24px; }
+    .trust-bar-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 8px; color: white; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 15px; }
+    .trust-item-icon { font-size: 18px; }
+
+    /* ─── BRANDS ─── */
+    .brands-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .brand-pill { background: var(--light-gray); border: 1px solid var(--border); padding: 7px 18px; border-radius: 50px; font-family: 'Outfit', sans-serif; font-size: 14px; font-weight: 600; color: var(--text-dark); transition: background .2s, color .2s, border-color .2s; cursor: default; }
+    .brand-pill:hover { background: var(--orange); color: white; border-color: var(--orange); }
+
+    /* ─── FRIDGE TYPES ─── */
+    .machine-types { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+    .machine-card { background: var(--white); border: 1.5px solid var(--border); border-radius: 16px; padding: 32px 28px; transition: box-shadow .25s, border-color .25s, transform .25s; }
+    .machine-card:hover { box-shadow: var(--shadow-lg); border-color: var(--orange); transform: translateY(-4px); }
+    .machine-icon { font-size: 36px; margin-bottom: 16px; }
+    .machine-card h3 { font-family: 'Outfit', sans-serif; font-size: 20px; font-weight: 700; margin-bottom: 10px; color: var(--text-dark); }
+    .machine-card p { font-size: 15px; color: var(--text-mid); line-height: 1.65; }
+
+    /* ─── PROBLEMS ─── */
+    .problems-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .problem-item { display: flex; align-items: flex-start; gap: 12px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 16px 20px; transition: background .2s, border-color .2s; }
+    .problem-item:hover { background: rgba(244,121,32,0.08); border-color: rgba(244,121,32,0.3); }
+    .problem-check { width: 22px; height: 22px; min-width: 22px; background: var(--orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 12px; margin-top: 1px; }
+    .problem-item p { font-size: 15px; color: rgba(255,255,255,0.82); }
+
+    /* ─── SERVICES ─── */
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .service-card { background: var(--white); border-radius: 16px; border: 1.5px solid var(--border); padding: 32px 24px; transition: box-shadow .25s, transform .25s, border-color .25s; }
+    .service-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); border-color: var(--orange); }
+    .service-icon-wrap { width: 52px; height: 52px; background: rgba(244,121,32,0.1); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 24px; margin-bottom: 18px; transition: background .2s; }
+    .service-card:hover .service-icon-wrap { background: var(--orange); }
+    .service-card h3 { font-family: 'Outfit', sans-serif; font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+    .service-card p { font-size: 14px; color: var(--text-mid); line-height: 1.65; }
+
+    /* ─── WHY CHOOSE ─── */
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .why-item { display: flex; gap: 16px; align-items: flex-start; padding: 24px; background: var(--white); border-radius: 14px; border: 1.5px solid var(--border); transition: box-shadow .2s, border-color .2s; }
+    .why-item:hover { box-shadow: var(--shadow); border-color: var(--orange); }
+    .why-dot { width: 36px; height: 36px; min-width: 36px; background: var(--orange); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 16px; }
+    .why-item strong { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 15px; display: block; margin-bottom: 4px; }
+    .why-item p { font-size: 14px; color: var(--text-mid); line-height: 1.55; }
+
+    /* ─── 4 STEPS ─── */
+    .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; }
+    .steps-grid::before { content: ''; position: absolute; top: 36px; left: calc(12.5% + 18px); right: calc(12.5% + 18px); height: 2px; background: linear-gradient(90deg, var(--orange), var(--orange-light)); z-index: 0; }
+    .step-card { text-align: center; padding: 32px 20px; background: var(--white); border-radius: 16px; border: 1.5px solid var(--border); position: relative; z-index: 1; transition: box-shadow .25s, transform .25s; }
+    .step-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+    .step-number { width: 52px; height: 52px; background: var(--orange); color: white; font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 800; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; box-shadow: 0 4px 16px rgba(244,121,32,0.35); }
+    .step-card h3 { font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .step-card p { font-size: 14px; color: var(--text-mid); line-height: 1.6; }
+
+    /* ─── AREAS ─── */
+    .areas-wrap { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .area-tag { background: rgba(244,121,32,0.09); border: 1px solid rgba(244,121,32,0.25); color: var(--orange-dark); font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 14px; padding: 8px 18px; border-radius: 50px; transition: background .2s, color .2s; cursor: default; }
+    .area-tag:hover { background: var(--orange); color: white; }
+
+    /* ─── FAQ ─── */
+    .faq-list { display: flex; flex-direction: column; gap: 12px; }
+    .faq-item { background: var(--white); border: 1.5px solid var(--border); border-radius: 14px; overflow: hidden; transition: border-color .2s; }
+    .faq-item.open { border-color: var(--orange); }
+    .faq-q { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; cursor: pointer; gap: 16px; }
+    .faq-q span { font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 600; color: var(--text-dark); }
+    .faq-toggle { width: 28px; height: 28px; min-width: 28px; background: var(--light-gray); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; color: var(--orange); font-weight: 700; transition: background .2s, transform .3s; }
+    .faq-item.open .faq-toggle { background: var(--orange); color: white; transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .35s ease, padding .3s; padding: 0 24px; font-size: 15px; color: var(--text-mid); line-height: 1.7; }
+    .faq-item.open .faq-a { max-height: 220px; padding-bottom: 20px; }
+
+    /* ─── CTA BANNER ─── */
+    .cta-banner { background: linear-gradient(135deg, var(--orange) 0%, var(--orange-dark) 100%); padding: 64px 24px; text-align: center; color: white; }
+    .cta-banner h2 { font-family: 'Outfit', sans-serif; font-size: clamp(26px, 3.5vw, 40px); font-weight: 800; margin-bottom: 14px; }
+    .cta-banner p { font-size: 17px; opacity: 0.88; margin-bottom: 32px; }
+    .cta-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn-white { background: white; color: var(--orange-dark); font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 16px; padding: 14px 28px; border-radius: 10px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: transform .15s, box-shadow .2s; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+    .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.2); }
+    .btn-white-outline { border: 2px solid rgba(255,255,255,0.6); color: white; font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 16px; padding: 12px 26px; border-radius: 10px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: background .2s, border-color .2s; }
+    .btn-white-outline:hover { background: rgba(255,255,255,0.12); border-color: white; }
+
+    /* ─── FOOTER ─── */
+    footer { background: var(--navy); color: rgba(255,255,255,0.7); padding: 48px 24px 28px; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; }
+    .footer-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; flex-wrap: wrap; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 24px; }
+    .footer-brand p { font-size: 14px; line-height: 1.7; max-width: 280px; margin-top: 12px; }
+    .footer-contact { display: flex; flex-direction: column; gap: 8px; }
+    .footer-contact a { color: rgba(255,255,255,0.75); text-decoration: none; font-size: 15px; display: flex; align-items: center; gap: 8px; transition: color .2s; }
+    .footer-contact a:hover { color: var(--orange-light); }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; font-size: 13px; }
+    .footer-bottom a { color: rgba(255,255,255,0.5); text-decoration: none; }
+    .footer-bottom a:hover { color: var(--orange-light); }
+
+    /* ─── CALL POPUP ─── */
+    .popup-overlay { position: fixed; inset: 0; background: rgba(13,27,42,0.7); z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 24px; backdrop-filter: blur(4px); animation: fadeIn .3s ease; }
+    .popup-overlay.hidden { display: none; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .popup-box { background: white; border-radius: 20px; max-width: 440px; width: 100%; overflow: hidden; box-shadow: 0 24px 80px rgba(13,27,42,0.4); animation: slideUp .35s ease; }
+    @keyframes slideUp { from { transform: translateY(30px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+    .popup-header { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); padding: 28px 28px 24px; text-align: center; position: relative; }
+    .popup-close { position: absolute; top: 14px; right: 14px; width: 30px; height: 30px; background: rgba(255,255,255,0.12); border: none; border-radius: 50%; color: rgba(255,255,255,0.7); font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background .2s; }
+    .popup-close:hover { background: rgba(255,255,255,0.22); }
+    .popup-icon { width: 60px; height: 60px; background: var(--orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; margin: 0 auto 14px; animation: ring 1.5s ease 0.8s; }
+    @keyframes ring { 0%, 100% { transform: scale(1); } 20% { transform: scale(1.12) rotate(-8deg); } 40% { transform: scale(1.12) rotate(8deg); } 60% { transform: scale(1.05) rotate(-4deg); } 80% { transform: scale(1.05) rotate(4deg); } }
+    .popup-header h2 { font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 800; color: white; margin-bottom: 6px; }
+    .popup-header p { font-size: 14px; color: rgba(255,255,255,0.65); }
+    .popup-body { padding: 28px; }
+    .popup-number { display: flex; align-items: center; justify-content: space-between; background: var(--off-white); border: 1.5px solid var(--border); border-radius: 12px; padding: 16px 20px; margin-bottom: 14px; }
+    .popup-number-label { font-size: 12px; color: var(--text-light); font-weight: 500; margin-bottom: 3px; }
+    .popup-number-val { font-family: 'Outfit', sans-serif; font-size: 20px; font-weight: 800; color: var(--navy); }
+    .popup-call-btn { width: 38px; height: 38px; background: var(--orange); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; font-size: 18px; transition: background .2s; }
+    .popup-call-btn:hover { background: var(--orange-dark); }
+    .popup-cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; margin-bottom: 16px; }
+    .popup-btn-call { display: flex; align-items: center; justify-content: center; gap: 8px; background: var(--orange); color: white; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 15px; padding: 13px 16px; border-radius: 10px; text-decoration: none; transition: background .2s; }
+    .popup-btn-call:hover { background: var(--orange-dark); }
+    .popup-btn-wa { display: flex; align-items: center; justify-content: center; gap: 8px; background: #25D366; color: white; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 15px; padding: 13px 16px; border-radius: 10px; text-decoration: none; transition: background .2s; }
+    .popup-btn-wa:hover { background: #1da851; }
+    .popup-dismiss { text-align: center; font-size: 13px; color: var(--text-light); }
+    .popup-dismiss button { background: none; border: none; color: var(--text-mid); cursor: pointer; text-decoration: underline; font-size: 13px; }
+    .popup-dismiss button:hover { color: var(--orange); }
+
+    /* ─── FLOATING BUTTONS ─── */
+    .float-call { position: fixed; bottom: 28px; right: 28px; z-index: 900; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; }
+    .float-btn { width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; border: none; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,0.25); transition: transform .15s, box-shadow .15s; text-decoration: none; }
+    .float-btn:hover { transform: scale(1.1); box-shadow: 0 8px 28px rgba(0,0,0,0.3); }
+    .float-call-btn { background: var(--orange); color: white; }
+    .float-wa-btn { background: #25D366; color: white; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .hero-visual { display: none; }
+      .machine-types, .services-grid, .why-grid { grid-template-columns: 1fr 1fr; }
+      .steps-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+      .steps-grid::before { display: none; }
+      .problems-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .machine-types, .services-grid, .why-grid, .steps-grid { grid-template-columns: 1fr; }
+      nav { display: none; }
+      .hamburger { display: block; }
+      .hero-stats { gap: 20px; flex-wrap: wrap; }
+      .trust-bar-inner { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- CALL POPUP -->
+  <div class="popup-overlay" id="callPopup">
+    <div class="popup-box">
+      <div class="popup-header">
+        <button class="popup-close" onclick="closePopup()" aria-label="Close">✕</button>
+        <div class="popup-icon">📞</div>
+        <h2>Book a Service Call</h2>
+        <p>Same-day doorstep refrigerator service across Mysore</p>
+      </div>
+      <div class="popup-body">
+        <div class="popup-number">
+          <div>
+            <div class="popup-number-label">Primary Number</div>
+            <div class="popup-number-val">+91 86605 19706</div>
+          </div>
+          <a href="tel:+918660519706" class="popup-call-btn">📞</a>
+        </div>
+        <div class="popup-number">
+          <div>
+            <div class="popup-number-label">Alternate Number</div>
+            <div class="popup-number-val">+91 79758 12516</div>
+          </div>
+          <a href="tel:+917975812516" class="popup-call-btn">📞</a>
+        </div>
+        <div class="popup-cta-row">
+          <a href="tel:+918660519706" class="popup-btn-call">📞 Call Now</a>
+          <a href="https://wa.me/918660519706" target="_blank" class="popup-btn-wa">💬 WhatsApp</a>
+        </div>
+        <div class="popup-dismiss">
+          <p>We'll respond within minutes &nbsp;|&nbsp; <button onclick="closePopup()">Dismiss</button></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING BUTTONS -->
+  <div class="float-call">
+    <a href="https://wa.me/918660519706" target="_blank" class="float-btn float-wa-btn" title="WhatsApp">💬</a>
+    <a href="tel:+918660519706" class="float-btn float-call-btn" title="Call Now">📞</a>
+  </div>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>✉️ <a href="mailto:smartcooling14@gmail.com">smartcooling14@gmail.com</a></span>
+      <span>📍 Mysore, Karnataka</span>
+      <span>📞 <a href="tel:+918660519706">+91 86605 19706</a> <span>|</span> <a href="tel:+917975812516">+91 79758 12516</a></span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-inner">
+      <a href="https://smartcoolsolutions.in" class="logo">
+        <div class="logo-icon">❄️</div>
+        Smart<span>Cool</span> Solutions
+      </a>
+      <nav>
+        <a href="https://smartcoolsolutions.in">Home</a>
+        <a href="https://smartcoolsolutions.in/#about">About</a>
+        <a href="https://smartcoolsolutions.in/#services">Services</a>
+        <a href="https://smartcoolsolutions.in/#blog">Blog</a>
+        <a href="tel:+918660519706" class="nav-cta">📞 Call Now</a>
+      </nav>
+      <button class="hamburger" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">⭐ Rated 4.7 / 5 · 1200+ Happy Customers</div>
+        <h1>Refrigerator Repair &amp; Services in <em>Mysore</em></h1>
+        <p class="hero-desc">When your fridge fails, you can't afford to wait days for help. Quick diagnosis, honest pricing, and a repair that lasts — we test cooling performance before we leave, so your food stays safe.</p>
+        <div class="hero-actions">
+          <a href="tel:+918660519706" class="btn-primary">📞 Call +91 86605 19706</a>
+          <a href="https://wa.me/918660519706" target="_blank" class="btn-outline">💬 WhatsApp Us</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">Same Day</div>
+            <div class="hero-stat-label">Doorstep Service</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">All Brands</div>
+            <div class="hero-stat-label">LG, Samsung, Whirlpool &amp; more</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">Warranted</div>
+            <div class="hero-stat-label">Work &amp; Spare Parts</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-head">
+            <div class="hero-card-icon">🚪</div>
+            <div class="hero-card-title">Single-Door Repair</div>
+          </div>
+          <p>Cooling failures, thermostat faults, excess frost, gas leaks, or compressor issues — fixed at your doorstep.</p>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-head">
+            <div class="hero-card-icon">🧊</div>
+            <div class="hero-card-title">Double-Door Repair</div>
+          </div>
+          <p>Freezer cooling but fridge warm, defrost problems, fan motor faults, or water collecting — fully handled.</p>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-head">
+            <div class="hero-card-icon">⬛</div>
+            <div class="hero-card-title">Side-by-Side &amp; Bottom-Freezer</div>
+          </div>
+          <p>Display errors, ice-maker faults, water dispenser issues, and compressor problems on premium models.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-bar-inner">
+      <div class="trust-item"><span class="trust-item-icon">✅</span> Transparent Pricing</div>
+      <div class="trust-item"><span class="trust-item-icon">🏠</span> Doorstep Service</div>
+      <div class="trust-item"><span class="trust-item-icon">🔧</span> Genuine Spare Parts</div>
+      <div class="trust-item"><span class="trust-item-icon">🛡️</span> Service Warranty</div>
+      <div class="trust-item"><span class="trust-item-icon">🕐</span> Same-Day Repair</div>
+    </div>
+  </div>
+
+  <!-- INTRO + BRANDS + TYPES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Every Brand · Every Model</div>
+        <h2 class="section-title">Trusted Refrigerator Repair in Mysore<br/>for Every Brand &amp; Model</h2>
+        <p class="section-sub">We repair every major brand sold in Mysore. Our technicians carry common spare parts, use genuine components, and test cooling performance before they leave.</p>
+      </div>
+      <div class="brands-grid">
+        <div class="brand-pill">LG</div>
+        <div class="brand-pill">Samsung</div>
+        <div class="brand-pill">Whirlpool</div>
+        <div class="brand-pill">Haier</div>
+        <div class="brand-pill">Godrej</div>
+        <div class="brand-pill">Bosch</div>
+        <div class="brand-pill">Panasonic</div>
+        <div class="brand-pill">Voltas</div>
+        <div class="brand-pill">+ More Brands</div>
+      </div>
+      <div class="machine-types">
+        <div class="machine-card">
+          <div class="machine-icon">🚪</div>
+          <h3>Single-Door Refrigerator Repair</h3>
+          <p>Cooling failures, thermostat faults, excess frost, gas leaks, or compressor issues — fixed at your doorstep with genuine parts and a full performance test.</p>
+        </div>
+        <div class="machine-card">
+          <div class="machine-icon">🧊</div>
+          <h3>Double-Door Refrigerator Repair</h3>
+          <p>Freezer cooling but fridge section warm, defrost problems, fan motor faults, or water collecting at the bottom — our experts handle the full range of double-door issues.</p>
+        </div>
+        <div class="machine-card">
+          <div class="machine-icon">⬛</div>
+          <h3>Side-by-Side &amp; Bottom-Freezer Repair</h3>
+          <p>Display errors, ice-maker faults, uneven cooling, water dispenser issues, and compressor or sensor problems on premium and large-capacity models.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMS -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label" style="color:var(--orange-light);">Diagnose Your Fridge</div>
+        <h2 class="section-title">Common Refrigerator Problems We Fix</h2>
+        <p class="section-sub">If your fridge is showing any of these signs, it's time to book a service. Addressing small issues early prevents bigger, costlier breakdowns.</p>
+      </div>
+      <div class="problems-grid">
+        <div class="problem-item"><div class="problem-check">✓</div><p>Fridge not cooling or cooling poorly</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Freezer working but the fridge section staying warm</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Excessive frost or ice buildup</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Water leaking from inside or underneath</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Compressor running constantly or not switching on</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Unusual noise or loud humming</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Gas leakage or refrigerant problems</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Door not sealing properly</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Bad odour inside the cabinet</p></div>
+        <div class="problem-item"><div class="problem-check">✓</div><p>Higher-than-usual electricity bills</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR SERVICES -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-label">What We Offer</div>
+        <h2 class="section-title">Our Complete Refrigerator Service in Mysore</h2>
+        <p class="section-sub">From gas refilling to compressor replacement — every aspect of refrigerator care covered with genuine parts and trained technicians.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon-wrap">🔍</div>
+          <h3>Repair &amp; Troubleshooting</h3>
+          <p>On-site inspection, exact fault diagnosis, and repair only after your approval. No surprise charges, no unnecessary replacements.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap">💨</div>
+          <h3>Gas Refilling &amp; Leak Fixing</h3>
+          <p>Leak detection, pipe repair, and refrigerant top-up to restore proper cooling. Correct gas pressure ensures better performance and efficiency.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap">⚙️</div>
+          <h3>Compressor &amp; Part Replacement</h3>
+          <p>Genuine compressors, thermostats, fan motors, sensors, gaskets, and PCB boards — all tested before handover.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap">❄️</div>
+          <h3>Cooling &amp; Defrost Repair</h3>
+          <p>Fixing weak cooling, defrost drain blocks, and frost buildup for even, efficient performance and lower electricity bills.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon-wrap">✨</div>
+          <h3>Maintenance &amp; Cleaning</h3>
+          <p>Coil cleaning, condenser checks, and a full health check-up to extend your fridge's life and prevent future breakdowns.</p>
+        </div>
+        <div class="service-card" style="border-color:var(--orange); background: linear-gradient(135deg, #fff9f5 0%, #fff 100%);">
+          <div class="service-icon-wrap" style="background:rgba(244,121,32,0.15);">📞</div>
+          <h3>Book a Service Now</h3>
+          <p>Call or WhatsApp us to schedule same-day doorstep service anywhere in Mysore. Fast, reliable, and transparent.</p>
+          <a href="tel:+918660519706" class="btn-primary" style="margin-top:16px; font-size:14px; padding:10px 20px;">Call +91 86605 19706</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Why Smart Cool Solutions</div>
+        <h2 class="section-title">Why Choose Smart Cool Solutions<br/>for Refrigerator Repair Near Me</h2>
+        <p class="section-sub">When you search for refrigerator repair near me or fridge repair in Mysore, you want someone who arrives on time, fixes it right, and charges fairly. That's exactly what we do.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-dot">🏠</div>
+          <div>
+            <strong>Same-Day Doorstep Service</strong>
+            <p>We cover all areas across Mysore and aim for same-day service, subject to technician availability in your area.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-dot">💰</div>
+          <div>
+            <strong>Transparent Pricing</strong>
+            <p>Clear estimate before any work begins. No hidden charges, no surprise bills. You approve before we start.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-dot">👨‍🔧</div>
+          <div>
+            <strong>Trained, Verified Technicians</strong>
+            <p>Experienced with all brands and models — from LG and Samsung to Godrej, Bosch, Haier, and beyond.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-dot">🔩</div>
+          <div>
+            <strong>Genuine Spare Parts</strong>
+            <p>We use genuine components for long-lasting repairs that don't need repeat servicing the following week.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-dot">🛡️</div>
+          <div>
+            <strong>Service Warranty</strong>
+            <p>We stand behind our work with a warranty on the repair performed, giving you complete peace of mind.</p>
+          </div>
+        </div>
+        <div class="why-item">
+          <div class="why-dot">✅</div>
+          <div>
+            <strong>Pay Only After You Approve</strong>
+            <p>Work begins only after you agree to the diagnosis and estimate. You're always in control of the repair.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-label">Simple Process</div>
+        <h2 class="section-title">How Our Refrigerator Service Works — 4 Simple Steps</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Book</h3>
+          <p>Call or WhatsApp us and tell us the issue. We'll schedule a same-day visit at your convenience.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Inspect &amp; Quote</h3>
+          <p>Our technician visits, diagnoses the fault, and shares a clear, honest estimate — no hidden charges.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Approve &amp; Repair</h3>
+          <p>Work begins only after you approve. We use genuine parts and complete the repair efficiently.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3>Test &amp; Handover</h3>
+          <p>We check cooling performance thoroughly and hand over your fridge in full working condition.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREAS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Coverage Areas</div>
+        <h2 class="section-title">Refrigerator Service Available Across Mysore</h2>
+        <p class="section-sub">We provide doorstep fridge repair and refrigerator services near you across all major localities in the Mysore district.</p>
+      </div>
+      <div class="areas-wrap">
+        <div class="area-tag">Kuvempunagar</div>
+        <div class="area-tag">Vijayanagar</div>
+        <div class="area-tag">Saraswathipuram</div>
+        <div class="area-tag">Gokulam</div>
+        <div class="area-tag">Jayalakshmipuram</div>
+        <div class="area-tag">Hebbal</div>
+        <div class="area-tag">Bogadi</div>
+        <div class="area-tag">Brindavan Extension</div>
+        <div class="area-tag">Dattagalli</div>
+        <div class="area-tag">Ramakrishna Nagar</div>
+        <div class="area-tag">Nanjangud Road</div>
+        <div class="area-tag">Hootagalli</div>
+        <div class="area-tag">+ All Major Localities</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-label">Got Questions?</div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list" style="max-width:800px; margin:0 auto;">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>What types of refrigerators do you repair in Mysore?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-a">We repair all types — single-door, double-door, side-by-side, and bottom-freezer models — across all major brands including LG, Samsung, Whirlpool, Haier, Godrej, and Bosch.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Do you provide doorstep refrigerator service near me?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-a">Yes. We offer doorstep fridge repair across Mysore. Our technician inspects the refrigerator at your home and gives a transparent estimate before starting any work.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Why is my refrigerator not cooling?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-a">Common causes include low refrigerant gas, a faulty compressor, condenser or evaporator fan problems, a defective thermostat, or dirty condenser coils. Our technician will pinpoint the exact cause during inspection.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>How much does refrigerator repair in Mysore cost?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-a">The final cost depends on the fault and any parts or gas required. We share a clear quote after inspection, and you only pay once you approve the repair. No hidden charges.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Why is my refrigerator leaking water?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-a">This is usually caused by a clogged or frozen defrost drain, a cracked water inlet valve, or a problem with the water tank assembly. We diagnose and fix the source rather than just clearing the symptom.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>How long does a refrigerator repair take?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-a">Most repairs are completed within 45–60 minutes after diagnosis. Compressor replacement or gas refilling may take a little longer.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Do you offer a warranty on refrigerator repairs?</span>
+            <div class="faq-toggle">+</div>
+          </div>
+          <div class="faq-a">Yes, we provide a service warranty on the repair work performed, along with genuine spare parts for lasting results.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to Fix Your Refrigerator?</h2>
+      <p>Same-day doorstep service across Mysore · Genuine parts · Service warranty · Pay only after approval</p>
+      <div class="cta-actions">
+        <a href="tel:+918660519706" class="btn-white">📞 Call +91 86605 19706</a>
+        <a href="https://wa.me/918660519706" target="_blank" class="btn-white-outline">💬 WhatsApp Us</a>
+        <a href="mailto:smartcooling14@gmail.com" class="btn-white-outline">✉️ Email Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="https://smartcoolsolutions.in" class="logo" style="color:white;">
+            <div class="logo-icon">❄️</div>
+            Smart<span>Cool</span> Solutions
+          </a>
+          <p>Mysore's trusted home appliance repair experts — AC, washing machines, refrigerators, geysers, and more. Fast, honest, and reliable.</p>
+        </div>
+        <div class="footer-contact">
+          <a href="tel:+918660519706">📞 +91 86605 19706</a>
+          <a href="tel:+917975812516">📞 +91 79758 12516</a>
+          <a href="mailto:smartcooling14@gmail.com">✉️ smartcooling14@gmail.com</a>
+          <a href="#">📍 Mysore, Karnataka</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Smart Cool Solutions. All rights reserved.</span>
+        <span><a href="https://smartcoolsolutions.in">Back to Main Site</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ─── POPUP ───
+    function closePopup() {
+      document.getElementById('callPopup').classList.add('hidden');
+      sessionStorage.setItem('popupDismissed', '1');
+    }
+    window.addEventListener('load', function () {
+      if (!sessionStorage.getItem('popupDismissed')) {
+        setTimeout(() => document.getElementById('callPopup').classList.remove('hidden'), 1800);
+      }
+    });
+    document.getElementById('callPopup').addEventListener('click', function (e) { if (e.target === this) closePopup(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePopup(); });
+
+    // ─── FAQ ───
+    function toggleFaq(el) {
+      const item = el.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // ─── HAMBURGER ───
+    function toggleMenu() {
+      const nav = document.querySelector('nav');
+      const isVisible = nav.style.display === 'flex';
+      nav.style.display = isVisible ? 'none' : 'flex';
+      nav.style.flexDirection = 'column';
+      nav.style.position = 'absolute';
+      nav.style.top = '68px';
+      nav.style.left = '0'; nav.style.right = '0';
+      nav.style.background = 'white';
+      nav.style.padding = '16px 24px';
+      nav.style.borderBottom = '1px solid #DEE4EC';
+      nav.style.boxShadow = '0 4px 16px rgba(13,27,42,0.08)';
+      nav.style.zIndex = '99';
+    }
+
+    // ─── SCROLL ANIMATIONS ───
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.opacity = '1';
+          e.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.machine-card, .service-card, .why-item, .step-card, .faq-item, .problem-item').forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(20px)';
+      el.style.transition = 'opacity 0.5s ease, transform 0.5s ease, box-shadow 0.25s, border-color 0.25s';
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
